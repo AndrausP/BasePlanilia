@@ -1,0 +1,20 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Ambiente / segredos
+.env
+.env.*
+.claude/settings.local.json
+
+# Dependências e builds
+node_modules/
+dist/
+build/
+__pycache__/
+*.log
